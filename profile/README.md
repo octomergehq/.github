@@ -9,8 +9,14 @@ Octomerge is an agent workspace in the cloud. Configure your agents once and run
 
 - **Get started:** [octomerge.dev](https://octomerge.dev)
 - **Read the manual:** [docs.octomerge.dev](https://docs.octomerge.dev)
+- **Join the community on Discord:** [octomerge.dev/discord](https://octomerge.dev/discord)
 - **Report a problem or suggest a feature:** [octomergehq/octomerge](https://github.com/octomergehq/octomerge/issues)
 
 Otti, our octopus, is drawn as a git octopus merge: one commit, many parents. Otti is also the co-author of the commits Octomerge's agents help write, as [@ottibot](https://github.com/ottibot).
 
-[X](https://x.com/octomergehq) · [LinkedIn](https://www.linkedin.com/company/octomerge) · [YouTube](https://www.youtube.com/@octomergehq) · [Instagram](https://www.instagram.com/octomerge)
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=IVI3Uwlwi0k"><img alt="One commit branches out into three and merges back into one, then Otti, the Octomerge wordmark and octomerge.dev" src="octomerge-loop.gif" width="600"></a>
+</p>
+<p align="center"><a href="https://www.youtube.com/watch?v=IVI3Uwlwi0k">Watch the tour on YouTube</a></p>
+
+[X](https://x.com/octomergehq) · [LinkedIn](https://www.linkedin.com/company/octomerge) · [YouTube](https://www.youtube.com/@octomergehq) · [Instagram](https://www.instagram.com/octomerge) · [TikTok](https://www.tiktok.com/@octomerge)
