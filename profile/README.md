@@ -19,4 +19,4 @@ Otti, our octopus, is drawn as a git octopus merge: one commit, many parents. Ot
 </p>
 <p align="center"><a href="https://www.youtube.com/watch?v=IVI3Uwlwi0k">Watch the tour on YouTube</a></p>
 
-[X](https://x.com/octomergehq) · [LinkedIn](https://www.linkedin.com/company/octomerge) · [YouTube](https://www.youtube.com/@octomergehq) · [Instagram](https://www.instagram.com/octomerge) · [TikTok](https://www.tiktok.com/@octomerge)
+[X](https://x.com/octomergehq) · [LinkedIn](https://www.linkedin.com/company/octomerge) · [YouTube](https://www.youtube.com/@octomergehq) · [TikTok](https://www.tiktok.com/@octomerge)
