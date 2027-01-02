@@ -20,4 +20,4 @@ Otti, Octomerge's octopus, is drawn as a git octopus merge, one commit with many
 </p>
 <p align="center"><a href="https://www.youtube.com/watch?v=IVI3Uwlwi0k">Watch the tour on YouTube</a></p>
 
-Octomerge is on [X](https://x.com/octomergehq), [LinkedIn](https://www.linkedin.com/company/octomerge), [YouTube](https://www.youtube.com/@octomergehq) and [TikTok](https://www.tiktok.com/@octomerge).
+Octomerge is on [X](https://x.com/octomergehq), [LinkedIn](https://www.linkedin.com/company/octomerge), [YouTube](https://www.youtube.com/@octomerge) and [TikTok](https://www.tiktok.com/@octomerge).
